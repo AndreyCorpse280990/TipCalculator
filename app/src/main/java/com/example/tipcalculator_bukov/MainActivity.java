@@ -30,7 +30,7 @@ public class MainActivity extends AppCompatActivity {
         textViewTotalAmount = findViewById(R.id.textViewTotalAmount);
         buttonCalculate = findViewById(R.id.buttonCalculate);
 
-        // Слушатель для Seep
+         // Слушатель для Seep
         seekBarTip.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
             @Override
             public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
